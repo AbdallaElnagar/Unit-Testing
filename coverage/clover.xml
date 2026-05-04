@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1777750747958" clover="3.2.0">
+  <project timestamp="1777750747958" name="All files">
+    <metrics statements="83" coveredstatements="83" conditionals="53" coveredconditionals="51" methods="31" coveredmethods="31" elements="167" coveredelements="165" complexity="0" loc="83" ncloc="83" packages="2" files="3" classes="3"/>
+    <package name="src">
+      <metrics statements="57" coveredstatements="57" conditionals="35" coveredconditionals="35" methods="22" coveredmethods="22"/>
+      <file name="patterns.ts" path="C:\Users\dell\Desktop\unitTest\src\patterns.ts">
+        <metrics statements="16" coveredstatements="16" conditionals="7" coveredconditionals="7" methods="9" coveredmethods="9"/>
+        <line num="21" count="11" type="cond" truecount="2" falsecount="0"/>
+        <line num="22" count="1" type="stmt"/>
+        <line num="25" count="10" type="cond" truecount="2" falsecount="0"/>
+        <line num="26" count="8" type="stmt"/>
+        <line num="27" count="22" type="stmt"/>
+        <line num="30" count="2" type="stmt"/>
+        <line num="31" count="5" type="stmt"/>
+        <line num="55" count="9" type="stmt"/>
+        <line num="59" count="9" type="stmt"/>
+        <line num="64" count="2" type="stmt"/>
+        <line num="71" count="8" type="cond" truecount="2" falsecount="0"/>
+        <line num="72" count="7" type="stmt"/>
+        <line num="81" count="2" type="stmt"/>
+        <line num="88" count="11" type="stmt"/>
+        <line num="89" count="11" type="stmt"/>
+        <line num="94" count="11" type="stmt"/>
+      </file>
+      <file name="utils.ts" path="C:\Users\dell\Desktop\unitTest\src\utils.ts">
+        <metrics statements="41" coveredstatements="41" conditionals="28" coveredconditionals="28" methods="13" coveredmethods="13"/>
+        <line num="9" count="5" type="stmt"/>
+        <line num="17" count="11" type="cond" truecount="2" falsecount="0"/>
+        <line num="18" count="8" type="cond" truecount="2" falsecount="0"/>
+        <line num="19" count="7" type="cond" truecount="2" falsecount="0"/>
+        <line num="20" count="6" type="stmt"/>
+        <line num="21" count="8" type="cond" truecount="2" falsecount="0"/>
+        <line num="23" count="4" type="stmt"/>
+        <line num="30" count="6" type="stmt"/>
+        <line num="37" count="5" type="stmt"/>
+        <line num="38" count="13" type="cond" truecount="2" falsecount="0"/>
+        <line num="39" count="13" type="stmt"/>
+        <line num="47" count="4" type="stmt"/>
+        <line num="48" count="4" type="stmt"/>
+        <line num="49" count="4" type="stmt"/>
+        <line num="50" count="4" type="stmt"/>
+        <line num="61" count="7" type="stmt"/>
+        <line num="62" count="7" type="stmt"/>
+        <line num="71" count="4" type="stmt"/>
+        <line num="72" count="4" type="stmt"/>
+        <line num="73" count="4" type="stmt"/>
+        <line num="74" count="4" type="stmt"/>
+        <line num="77" count="4" type="stmt"/>
+        <line num="78" count="4" type="stmt"/>
+        <line num="81" count="58" type="cond" truecount="2" falsecount="0"/>
+        <line num="82" count="52" type="stmt"/>
+        <line num="84" count="6" type="stmt"/>
+        <line num="94" count="4" type="stmt"/>
+        <line num="95" count="13" type="stmt"/>
+        <line num="96" count="13" type="cond" truecount="2" falsecount="0"/>
+        <line num="97" count="8" type="stmt"/>
+        <line num="99" count="13" type="stmt"/>
+        <line num="100" count="13" type="stmt"/>
+        <line num="109" count="37" type="cond" truecount="2" falsecount="0"/>
+        <line num="111" count="22" type="cond" truecount="4" falsecount="0"/>
+        <line num="112" count="20" type="cond" truecount="4" falsecount="0"/>
+        <line num="114" count="13" type="cond" truecount="2" falsecount="0"/>
+        <line num="116" count="12" type="stmt"/>
+        <line num="117" count="12" type="stmt"/>
+        <line num="119" count="12" type="cond" truecount="2" falsecount="0"/>
+        <line num="121" count="11" type="stmt"/>
+        <line num="122" count="19" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.components">
+      <metrics statements="26" coveredstatements="26" conditionals="18" coveredconditionals="16" methods="9" coveredmethods="9"/>
+      <file name="UserDashboard.tsx" path="C:\Users\dell\Desktop\unitTest\src\components\UserDashboard.tsx">
+        <metrics statements="26" coveredstatements="26" conditionals="18" coveredconditionals="16" methods="9" coveredmethods="9"/>
+        <line num="20" count="1" type="stmt"/>
+        <line num="25" count="32" type="stmt"/>
+        <line num="38" count="5" type="stmt"/>
+        <line num="50" count="3" type="stmt"/>
+        <line num="63" count="5" type="stmt"/>
+        <line num="66" count="15" type="stmt"/>
+        <line num="83" count="45" type="stmt"/>
+        <line num="85" count="45" type="stmt"/>
+        <line num="86" count="16" type="stmt"/>
+        <line num="89" count="16" type="stmt"/>
+        <line num="90" count="16" type="stmt"/>
+        <line num="91" count="16" type="stmt"/>
+        <line num="92" count="14" type="cond" truecount="2" falsecount="0"/>
+        <line num="93" count="4" type="stmt"/>
+        <line num="95" count="10" type="stmt"/>
+        <line num="97" count="10" type="cond" truecount="2" falsecount="0"/>
+        <line num="98" count="8" type="cond" truecount="2" falsecount="0"/>
+        <line num="99" count="3" type="stmt"/>
+        <line num="101" count="5" type="stmt"/>
+        <line num="105" count="5" type="cond" truecount="1" falsecount="1"/>
+        <line num="106" count="5" type="cond" truecount="1" falsecount="1"/>
+        <line num="107" count="5" type="stmt"/>
+        <line num="112" count="16" type="stmt"/>
+        <line num="114" count="16" type="stmt"/>
+        <line num="115" count="16" type="stmt"/>
+        <line num="119" count="45" type="stmt"/>
+      </file>
+    </package>
+  </project>
+</coverage>
